@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-21",
+  "generated": "2026-12-28",
   "source": "Zenodo review reports (r2 community)",
   "reviewers": [
     {
       "name": "Altegoer, Luisa",
       "orcid": "0000-0001-8466-7328",
-      "country": "IT",
+      "country": "DE",
       "gender": "unknown"
     },
     {
       "name": "Bergmann, Christina",
       "orcid": "0000-0003-2656-9070",
-      "country": "NL",
+      "country": "DE",
       "gender": "female"
     },
     {
@@ -35,7 +35,7 @@
     {
       "name": "Muehlemann, Samuel",
       "orcid": "0000-0001-7361-6787",
-      "country": "NL",
+      "country": "DE",
       "gender": "male"
     },
     {
@@ -65,13 +65,13 @@
     {
       "name": "Raphael Merz",
       "orcid": "0000-0002-9474-3379",
-      "country": "NL",
+      "country": "DE",
       "gender": "unknown"
     },
     {
       "name": "Ross, Robert",
       "orcid": "0000-0001-8711-1675",
-      "country": "ES",
+      "country": "AU",
       "gender": "male"
     },
     {
@@ -96,12 +96,10 @@
   "totals": {
     "count": 15,
     "byCountry": {
+      "AU": 1,
       "BR": 1,
-      "DE": 2,
-      "ES": 1,
-      "GB": 2,
-      "IT": 1,
-      "NL": 3
+      "DE": 6,
+      "GB": 2
     },
     "byGender": {
       "female": 6,
